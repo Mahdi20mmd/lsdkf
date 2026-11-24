@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>html & css practise</title>
+
+    <style>
+      .a10 {
+        background-color: rgb(255, 216, 20);
+        color: black;
+        padding: 5px 50px;
+        border: none;
+        border-radius: 25px;
+      }
+
+      .b10 {
+        padding: 10px 15px;
+        border: none;
+        border-radius: 3px;
+        margin-right: 20px;
+        font-weight: bold;
+      }
+
+      .ba10 {
+        background-color: black;
+        color: white;
+      }
+
+      .bb10 {
+        background-color: rgb(230, 230, 230);
+        color: black;
+      }
+
+      .toggle {
+        background-color: rgb(230, 230, 230);
+        color: black;
+        border: none;
+        padding: 8px 15px;
+        border-radius: 5px;
+      }
+
+      .toggled {
+        background-color: black;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <button class="a10">Add to Cart</button><br /><br />
+    <br />
+
+    <button class="b10 ba10">Request now</button>
+    <button class="b10 bb10">Schedule for later</button>
+
+    <button class="js-button a10">Test</button><br /><br /><br />
+
+    <button class="toggle toggle1" onclick="toToggle('toggle1')">Gaming</button>
+    <button class="toggle toggle2" onclick="toToggle('toggle2')">Music</button>
+    <button class="toggle toggle3" onclick="toToggle('toggle3')">Tech</button>
+
+    <script>
+      console.log(
+        document.querySelector(".js-button").classList.contains("js-button"),
+      );
+
+      function toToggle(buttonToToggle) {
+        const toggleButton = document.querySelector(`.${buttonToToggle}`);
+
+        if (!toggleButton.classList.contains("toggled")) {
+          const turnOff = document.querySelector('.toggled')
+          if(turnOff){
+            turnOff.classList.remove('toggled')
+          }
+          
+          toggleButton.classList.add("toggled");
+        } else {
+          toggleButton.classList.remove("toggled");
+        }
+      }
+    </script>
+  </body>
+</html>

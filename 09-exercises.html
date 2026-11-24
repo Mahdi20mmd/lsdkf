@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>dom exercises</title>
+</head>
+<body>
+  <button>9a</button><br><br>
+  <button class="js-button">9b</button><br><br>
+
+  <button onclick="
+    document.querySelector('p')
+      .innerHTML = 'You chose:heads'
+  ">heads</button>
+  <button onclick="
+     document.querySelector('p')
+      .innerHTML = 'You chose:tails'
+  ">tails</button>
+  <p></p> <br>
+
+
+
+  <input type="text" placeholder="Name" onkeydown="
+    handleNameKeydown(event)
+  ">
+  <button onclick="
+    nameDisplay();
+  ">Submit</button>
+  <h3></h3>
+
+  <script>
+    console.log(document.querySelector('button'))
+    document.querySelector('.js-button')
+      .innerHTML = 'changed';
+    
+    function nameDisplay(){
+        document.querySelector('h3')
+      .innerText = `Your name is: ${document.querySelector('input').value}`
+    }
+
+
+    function handleNameKeydown(event){
+      if(event.key === 'Enter'){
+        nameDisplay()
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>card quantity</title>
+  </head>
+  <body>
+    <button onclick="console.log(`Cart quantity: ${cartQuantity}`)">
+      show quantity
+    </button>
+    <button
+      onclick="
+        if (cartQuantity + 1 <= 10) {
+          cartQuantity++;
+          console.log(`Cart quantity: ${cartQuantity}`);
+        } else {
+          console.log('the cart is full');
+        }
+      "
+    >
+      Add to Cart
+    </button>
+    <button
+      onclick="
+        if ((cartQuantity + 2 <= 10)) {
+          cartQuantity += 2;
+          console.log(`Cart quantity: ${cartQuantity}`);
+        } else {
+          console.log('the cart is full');
+        }
+      "
+    >
+      +2
+    </button>
+    <button
+      onclick="
+
+        if ((cartQuantity + 3 <= 10)) {
+          cartQuantity += 3;
+          console.log(`Cart quantity: ${cartQuantity}`);
+        } else {
+          console.log('the cart is full');
+        }
+      "
+    >
+      +3
+    </button>
+    <button
+      onclick="
+        cartQuantity = 0;
+        console.log(`cart was reset.`);
+      "
+    >
+      Reset card
+    </button>
+
+    <button
+      onclick="
+        if ((cartQuantity + 4 <= 10)) {
+          cartQuantity += 4;
+          console.log(`Cart quantity: ${cartQuantity}`);
+        } else {
+          console.log('the cart is full');
+        }
+      "
+    >
+      +4
+    </button>
+
+    <button
+      onclick="
+        if ((cartQuantity + 5 <= 10)) {
+          cartQuantity += 5;
+          console.log(`Cart quantity: ${cartQuantity}`);
+        } else {
+          console.log('the cart is full');
+        }
+      "
+    >
+      +5
+    </button>
+
+    <button
+      onclick="
+        if ((cartQuantity -1 >=0)) {
+          cartQuantity --;
+          console.log(`Cart quantity: ${cartQuantity}`);
+        } else {
+          console.log('not enough items in the cart');
+        }
+      "
+    >
+      Remove from cart
+    </button>
+
+    <button
+      onclick="
+        if ((cartQuantity - 2 >=0)) {
+          cartQuantity -= 2;
+          console.log(`Cart quantity: ${cartQuantity}`);
+        } else {
+          console.log('not enough items in the cart');
+        }
+      "
+    >
+      -2
+    </button>
+
+    <button
+      onclick="
+        if ((cartQuantity - 3 >=0)) {
+          cartQuantity -= 3;
+          console.log(`Cart quantity: ${cartQuantity}`);
+        } else {
+          console.log('not enough items in the cart');
+        }
+      "
+    >
+      -3
+    </button>
+
+    <script>
+      let cartQuantity = 0;
+
+      const variable2 = 2;
+
+      const firstMessage = "hello";
+
+      const firstBool = false;
+
+      console.log(typeof firstMessage);
+      console.log(typeof firstBool);
+      console.log(typeof variable2);
+
+      const name = "mahdi";
+      console.log(name);
+      const cost = 5 + 2 * 3 + 9;
+      console.log(`cost of food: $${cost}`);
+
+      const tax = cost * 0.1;
+      console.log(`Tax(10%):$${tax}`);
+
+      const totalCost = tax + cost;
+      console.log(`Total cost:$${totalCost}`);
+    </script>
+  </body>
+</html>

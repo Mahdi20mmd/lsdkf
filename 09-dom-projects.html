@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>projects</title>
+  </head>
+  <body>
+    <p>YouTube Subscribe Button</p>
+    <button onclick="subscribe()" class="js-subscribe-button">Subscribe</button>
+
+    <script>
+      let isSubcribe = true;
+
+      function subscribe() {
+        const buttonElement = document.querySelector(".js-subscribe-button");
+
+        if (buttonElement.innerText === "Subscribe") {
+          buttonElement.innerHTML = "Subscribed";
+        } else {
+          buttonElement.innerHTML = "Subscribe";
+        }
+
+        /* if (isSubcribe) {
+          document.querySelector("button").innerHTML = "Subscribed";
+          isSubcribe = false;
+        } else {
+          document.querySelector("button").innerHTML = "Subscribe";
+          isSubcribe = true;
+        } */
+      }
+
+      click;
+    </script>
+  </body>
+</html>

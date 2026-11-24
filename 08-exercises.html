@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>object exercises</title>
+  </head>
+  <body>
+    <button onclick="palyGame('heads')">heads</button>
+    <button onclick="palyGame('tails')">tails</button>
+    <script>
+      const basketball = {
+        name: "basketball",
+        price: 2095,
+      };
+      console.log(basketball);
+
+      basketball.price += 500;
+
+      console.log(basketball.price);
+
+      basketball["delivery-time"] = "3days";
+      console.log(basketball["delivery-time"]);
+
+      function comparePrice(product1, product2) {
+        if (product1.price < product2.price) {
+          return product1.name;
+        } else {
+          return product2.name;
+        }
+      }
+
+      firstCompareProduct = {
+        name: "iphone17",
+        price: 1100,
+      };
+
+      secondCompareProduct = {
+        name: "iphone18",
+        price: 1300,
+      };
+
+      console.log(comparePrice(firstCompareProduct, secondCompareProduct));
+
+      function isSameProduct(product1, product2) {
+        if (
+          product1.name === product2.name &&
+          product1.price === product2.price
+        ) {
+          return true;
+        } else {
+          return false;
+        }
+      }
+
+      const iphone = {
+        name: "new",
+        price: 999,
+      };
+
+      const iphoneProMax = {
+        name: "new",
+        price: 999,
+      };
+
+      console.log(isSameProduct(iphone, iphoneProMax));
+      console.log(isSameProduct(iphone, firstCompareProduct));
+
+      const testVar = "test      ";
+
+      console.log(testVar.repeat(3));
+
+      let guess;
+
+      const score =JSON.parse( localStorage.getItem('coinScore')) ||{
+
+        wins:0,
+        losses:0
+      }
+      function palyGame(guess) {
+        // const randomNumber = Math.random();
+        const result =  Math.random() < 0.5 ? "heads" : "tails";
+
+        const win = guess === result;
+        win?score.wins++:score.losses++;
+        localStorage.setItem('coinScore',JSON.stringify(score))
+        console.log( win ? "You win!" : "You lose!");
+        console.log(score)
+      }
+    </script>
+  </body>
+</html>

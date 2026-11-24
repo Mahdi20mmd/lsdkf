@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>App</title>
+
+  <!--  <button
+      class="js-finish-button"
+      onclick="
+        const toChange = document.querySelector('.js-finish-button');
+        toChange.innerHTML = 'Loading...';
+        setTimeout(() => {
+          toChange.innerHTML = 'Finished!';
+        }, 1000);
+      "
+    >
+      Start
+    </button>
+
+
+    <button  onclick="
+      clearInterval(intervalId);
+      document.querySelector('.js-add-to-cart').
+        innerHTML='Added';
+        intervalId = setTimeout(() => {
+        document.querySelector('.js-add-to-cart')
+          .innerHTML = '';
+      }, 2000);
+
+
+    ">
+      Add to cart
+    </button>
+
+
+    <button onclick="messages++">Add</button>
+    <button onclick="if(messages>0){messages--}">Remove</button>
+
+    <p class="js-add-to-cart"></p>
+  -->
+
+
+
+
+  </head>
+  <body>
+    <script>
+      /*
+      let intervalId;
+      const add = function () {
+        console.log(2 + 3);
+      };
+      add();
+      add();
+
+      function runTwice(fun) {
+        fun();
+        fun();
+      }
+      runTwice(function () {
+        console.log("12b");
+      });
+      runTwice(add);
+
+
+      let messages = 0
+
+      setInterval(() => {
+
+        if(document.title === 'App' && messages>0){
+          document.title = `(${messages})New messages1`
+        }else{
+          document.title = 'App'
+        }
+        
+      }, 1000);*/
+
+
+      const multiply = (num1,num2)=>console.log(num1*num2)
+      multiply(2,3)
+      multiply(7,10)
+
+
+      function countPositive(nums){
+        let positiveCounter = 0;
+        nums.forEach(element => {
+          if(element>=0){positiveCounter++}
+        });
+        console.log(positiveCounter)
+      }
+
+      countPositive([1,-3,5])
+      countPositive([-2,3,-5,7,10])
+      
+
+
+      function addNum(array,num){
+        console.log(array.map(element=>element+num))
+      }
+      addNum([1,2,3],2)
+      addNum([-2,-1,0,99],2)
+
+      console.log('remove egg')
+      function removeEgg(foods){
+        let eggCounter=0;
+        console.log(foods.filter((item)=>{
+          eggCounter++;
+          return !(item ==="egg" && eggCounter<=2)
+        }))
+      }
+
+      removeEgg(['egg','egg','apple','egg','ham'])
+
+    
+
+    </script>
+  </body>
+</html>

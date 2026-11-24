@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>render</title>
+  </head>
+  <body>
+    <p>To do List practice</p>
+    <input type="text" placeholder="Todo name" class="js-input" />
+    <button class="js-add-button" onclick="render()">Add</button>
+
+    <p class="js-paragraph"></p>
+
+    <script>
+      const todoList = [];
+
+      function render(){
+
+        addTodo();
+        let addToDoHtml = ''
+        for (let i = 0 ; i<todoList.length;i++){
+          const task = todoList[i];
+          addToDoHtml +=`<p>${task}<button>Delete</button></p>
+            `
+        }
+
+        document.querySelector('.js-paragraph').innerHTML= addToDoHtml;
+
+
+
+      }
+
+      function addTodo() {
+        const todo = document.querySelector(".js-input");
+
+        let name = todo.value;
+        todoList.push(name);
+
+        console.log(todoList);
+        todo.value = '';
+
+        
+      }
+
+
+
+    </script>
+  </body>
+</html>

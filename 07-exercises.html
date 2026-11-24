@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>07 exercises</title>
+    
+</head>
+<body>
+
+
+
+
+  <script>
+    
+    function greet(name){
+      name?console.log(`Hello ${name}`):console.log('hi there!')
+    }
+    greet("ali")
+    greet()
+
+
+    function convertToFarenheit(celsius){
+      return (celsius*9/5)+32;
+    }
+    
+    function convertToCelsius(farenheit){
+      return (farenheit-32)*5/9;
+    }
+
+    function convertTemperature(degrees,unit){
+
+      if(unit === "C"){
+        return convertToFarenheit(degrees)+ 'F'
+      }else if(unit === 'F'){
+        return convertToCelsius(degrees) + 'C'
+      }else{
+        return `invalid unit ${unit}`
+      }
+    }
+
+
+    console.log(convertTemperature(25,'C'))
+    console.log(convertTemperature(86,'F'))
+    console.log(convertTemperature(86,'f'))
+
+
+
+
+    function convertLength(Length, from , to){
+
+      if (from === to){
+        return Length + ' ' + to
+
+      }
+      if(from === 'km'){
+        if(to==='miles'){
+          return Length/1.6 + ' ' + to ;
+        }else if(to==='feet'){
+          return Length*3281+ ' ' + to ;
+        }
+
+      }else if(from === 'miles'){
+        if(to === 'km'){
+          return Length*1.6 +' ' + to ;
+        }else if(to ==='feet'){
+          return Length*5280 + ' ' + to ;
+          
+        }
+
+      }else if(from ==='feet'){
+        if(to==='miles'){
+          return Length/5280+ ' ' + to ;
+          
+        }else if(from ==='km'){
+          return Length/3281+ ' ' + to ;
+
+        }
+
+
+      }else{
+        return   `invalid unit `
+      }
+    }
+
+    console.log(convertLength(50,'miles','miles'));
+    console.log(convertLength(5,'miles','km'));
+    console.log(convertLength(32,'km','miles'));
+
+    console.log(convertLength(5,'miles','km'));
+    console.log(convertLength(5,'miles','feet'));
+    console.log(convertLength(5,'km','feet'));
+
+
+
+
+  </script>
+  
+</body>
+</html>
