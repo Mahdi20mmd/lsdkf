@@ -1,4 +1,4 @@
-import { formatCurrency } from "../javascript-amazon-project/scripts/utils/money.js";
+import { formatCurrency } from "../../javascript-amazon-project/scripts/utils/money.js";
 
 console.log('test suite : format currency')
 
